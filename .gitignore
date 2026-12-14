@@ -1,0 +1,5 @@
+data/*
+!data/.gitkeep
+reports/spark_features/
+__pycache__/
+tableau/customers_scored.csv
