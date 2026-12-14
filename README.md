@@ -28,6 +28,12 @@ score every customer with a model, pick a decision threshold based on business c
 2. Reviewing just the riskiest 20% of customers would reach more than half of next month's defaulters.
 3. Low credit-limit customers default about 1.3-1.4x more often across age groups, so limit-increase and outreach rules should weigh limit and payment behavior together.
 
+## Charts
+
+| Model ranking (ROC curve) | What drives default risk |
+|---|---|
+| ![ROC curve](reports/roc_curve.png) | ![Top drivers](reports/top_drivers.png) |
+
 ## How to run
 1. Download the data: Kaggle "Default of Credit Card Clients Dataset" → `UCI_Credit_Card.csv`
    (or the UCI .xls file) and put it in `data/`.
