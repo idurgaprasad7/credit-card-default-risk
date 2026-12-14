@@ -1,0 +1,35 @@
+{
+  "logistic_regression": {
+    "auc": 0.771,
+    "ks": 0.432
+  },
+  "gradient_boosting": {
+    "auc": 0.802,
+    "ks": 0.461
+  },
+  "chosen_model": "gradient_boosting",
+  "threshold": 0.15,
+  "precision": 0.362,
+  "recall_defaulters_caught": 0.81,
+  "flagged_share": 0.495,
+  "confusion_matrix": {
+    "tn": 3474,
+    "fp": 2367,
+    "fn": 315,
+    "tp": 1344
+  },
+  "defaults_in_top_10pct": 0.329,
+  "defaults_in_top_20pct": 0.539,
+  "top_drivers": {
+    "MAX_DELAY": 0.0316,
+    "PAY_1": 0.0263,
+    "BILL_AMT1": 0.0119,
+    "PAY_AMT2": 0.0065,
+    "MONTHS_DELINQUENT": 0.0064,
+    "UTILIZATION": 0.0063,
+    "LIMIT_BAL": 0.0063,
+    "AVG_UTIL_6M": 0.0057,
+    "PAY_AMT1": 0.0057,
+    "PAY_AMT3": 0.0039
+  }
+}
