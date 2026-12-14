@@ -4,6 +4,8 @@ Analysis and risk model for **30,000 credit card customers** (UCI "Default of Cr
 built the way a bank analytics team would: clean the data, find the riskiest segments with SQL,
 score every customer with a model, pick a decision threshold based on business cost, and publish a Tableau dashboard.
 
+**Live dashboard:** [Credit Card Default Risk on Tableau Public](https://public.tableau.com/app/profile/durga.prasad.gundepalli/viz/CreditCardDefaultRiskAnalysis_17972854920410/CreditCardDefaultRiskWhoWillMissNextMonthsPayment)
+
 **Tools:** SQL (SQLite, window functions) · Python (pandas, scikit-learn) · PySpark (Spark SQL, MLlib) · Tableau
 
 ## Business questions
